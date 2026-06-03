@@ -1,1 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Claude Code Master Guide</title>
+
+<style>
+:root{
+--bg:#f5f7fb;
+--card:#ffffff;
+--text:#1e293b;
+--muted:#64748b;
+--primary:#7c3aed;
+--secondary:#06b6d4;
+--success:#10b981;
+--warning:#f59e0b;
+--border:#e2e8f0;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+background:var(--bg);
+color:var(--text);
+line-height:1.7;
+}
+
+.hero{
+background:
+linear-gradient(135deg,#0f172a,#1e1b4b,#312e81);
+color:white;
+padding:60px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:clamp(2rem,6vw,4rem);
+margin-bottom:15px;
+}
+
+.hero p{
+max-width:800px;
+margin:auto;
+color:#cbd5e1;
+}
+
+.badges{
+margin-top:25px;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+}
+
+.badge{
+padding:8px 14px;
+border-radius:999px;
+background:rgba(255,255,255,0.12);
+border:1px solid rgba(255,255,255,0.2);
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:20px;
+}
+
+.section{
+background:white;
+border-radius:16px;
+padding:25px;
+margin-bottom:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.05);
+}
+
+.section h2{
+margin-bottom:15px;
+color:var(--primary);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+margin-top:15px;
+}
+
+.card{
+border:1px solid var(--border);
+border-radius:12px;
+padding:20px;
+background:#fafcff;
+}
+
+.card h3{
+margin-bottom:10px;
+color:var(--primary);
+}
+
+pre{
+background:#0f172a;
+color:#dbeafe;
+padding:15px;
+border-radius:12px;
+overflow:auto;
+margin-top:10px;
+}
+
+.code-title{
+font-weight:bold;
+margin-top:15px;
+color:var(--secondary);
+}
+
+ul{
+padding-left:20px;
+}
+
+li{
+margin-bottom:8px;
+}
+
+.note{
+background:#eef2ff;
+border-left:5px solid var(--primary);
+padding:15px;
+border-radius:10px;
+margin-top:15px;
+}
+
+.success{
+background:#ecfdf5;
+border-left-color:var(--success);
+}
+
+.warning{
+background:#fff7ed;
+border-left-color:var(--warning);
+}
+
+.footer{
+text-align:center;
+padding:40px;
+color:var(--muted);
+}
+
+@media(max-width:768px){
+.hero{
+padding:40px 15px;
+}
+.section{
+padding:18px;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+<h1>🚀 Claude Code Master Guide</h1>
+
+<p>
+Master Claude Code, VS Code, GitHub, Git, HTML, Python, AI Development,
+Oracle DBA Automation, and Study Website Creation.
+</p>
+
+<div class="badges">
+<div class="badge">Claude Code</div>
+<div class="badge">VS Code</div>
+<div class="badge">GitHub</div>
+<div class="badge">Python</div>
+<div class="badge">Oracle DBA</div>
+<div class="badge">AI Development</div>
+</div>
+</div>
+
+<div class="container">
+
+<div class="section">
+<h2>1. What is Claude Code?</h2>
+
+<p>
+Claude Code is an AI coding assistant from Anthropic that works directly
+inside your terminal and development environment.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>💻 Development</h3>
+<p>Create websites, Python scripts, APIs, dashboards and automation tools.</p>
+</div>
+
+<div class="card">
+<h3>🧠 AI Assistant</h3>
+<p>Analyze codebases, explain architecture and generate solutions.</p>
+</div>
+
+<div class="card">
+<h3>🔍 Project Understanding</h3>
+<p>Reads project structure and understands context.</p>
+</div>
+
+<div class="card">
+<h3>⚡ Productivity</h3>
+<p>Reduces repetitive coding and troubleshooting work.</p>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>2. Installation</h2>
+
+<div class="code-title">Install Claude Code</div>
+
+<pre>
+npm install -g @anthropic-ai/claude-code
+</pre>
+
+<div class="code-title">Verify Installation</div>
+
+<pre>
+claude --version
+</pre>
+
+<div class="code-title">Login</div>
+
+<pre>
+claude
+</pre>
+
+<div class="note success">
+✅ If Claude launches successfully, installation is complete.
+</div>
+
+</div>
+
+<div class="section">
+<h2>3. VS Code Workflow</h2>
+
+<div class="code-title">Open Project</div>
+
+<pre>
+cd ~/projects/my-project
+code .
+</pre>
+
+<div class="code-title">Start Claude</div>
+
+<pre>
+claude
+</pre>
+
+<div class="code-title">Daily Startup</div>
+
+<pre>
+git status
+git pull
+claude
+</pre>
+
+</div>
+
+<div class="section">
+<h2>4. CLAUDE.md Memory File</h2>
+
+<p>
+CLAUDE.md allows Claude Code to remember project instructions.
+</p>
+
+<pre>
+touch CLAUDE.md
+</pre>
+
+<pre>
+# Project Memory
+
+Project: Study Dashboard
+
+Rules:
+- Mobile first
+- Keep UI style
+- Use HTML/CSS/JS only
+
+Deployment:
+GitHub Pages
+
+Validation:
+Check mobile view
+</pre>
+
+<div class="note">
+📌 Always ask Claude to read CLAUDE.md before making changes.
+</div>
+
+</div>
+
+<div class="section">
+<h2>5. Most Useful Commands</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Start Claude</h3>
+<pre>claude</pre>
+</div>
+
+<div class="card">
+<h3>Continue Session</h3>
+<pre>claude --continue</pre>
+</div>
+
+<div class="card">
+<h3>Resume Last Session</h3>
+<pre>claude --resume</pre>
+</div>
+
+<div class="card">
+<h3>Help</h3>
+<pre>claude --help</pre>
+</div>
+
+</div>
+
+</div>
+
+<div class="section">
+<h2>6. Safe Prompts</h2>
+
+<div class="code-title">Analyze First</div>
+
+<pre>
+Read CLAUDE.md first.
+
+Analyze:
+1. Project structure
+2. Main files
+3. Build process
+
+Do not modify anything.
+</pre>
+
+<div class="code-title">Before Editing</div>
+
+<pre>
+Read CLAUDE.md.
+
+Create a plan.
+
+List files to be modified.
+
+Wait for approval.
+</pre>
+
+<div class="code-title">Single File Update</div>
+
+<pre>
+Update only chapter5.html.
+
+Do not modify other files.
+</pre>
+
+</div>
+
+<div class="section">
+<h2>7. Git Workflow</h2>
+
+<pre>
+git status
+
+git diff
+
+git add .
+
+git commit -m "Update website"
+
+git push
+</pre>
+
+<div class="note warning">
+⚠ Always run git status before making changes.
+</div>
+
+</div>
+
+<div class="section">
+<h2>8. GitHub Pages Deployment</h2>
+
+<pre>
+git add .
+git commit -m "Publish update"
+git push origin main
+</pre>
+
+<p>Website Example:</p>
+
+<pre>
+https://username.github.io/project/
+</pre>
+
+</div>
+
+<div class="section">
+<h2>9. Claude Code for Oracle DBA</h2>
+
+<div class="code-title">Performance Analysis</div>
+
+<pre>
+Act as a senior Oracle DBA.
+
+Analyze:
+- AWR
+- ASH
+- ADDM
+
+Provide findings and recommendations.
+</pre>
+
+<div class="code-title">SQL Review</div>
+
+<pre>
+Review this SQL.
+
+Provide:
+- Performance analysis
+- Execution plan review
+- DOP recommendations
+- Risk assessment
+</pre>
+
+</div>
+
+<div class="section">
+<h2>10. Claude Code for Python Projects</h2>
+
+<pre>
+Create Python project:
+
+Requirements:
+- Logging
+- JSON configuration
+- Error handling
+- HTML reporting
+- Mobile-friendly dashboard
+</pre>
+
+</div>
+
+<div class="section">
+<h2>11. Claude Code for Study Websites</h2>
+
+<pre>
+Create a study website.
+
+Requirements:
+- Mobile responsive
+- Dark mode
+- Flashcards
+- Quiz section
+- Progress tracker
+
+Languages:
+- English
+- Chinese
+- Malay
+</pre>
+
+<div class="note success">
+Perfect for creating study dashboards for your son.
+</div>
+
+</div>
+
+<div class="section">
+<h2>12. Ultimate Cheat Sheet</h2>
+
+<pre>
+claude
+claude --continue
+claude --resume
+claude --help
+
+git status
+git diff
+git add .
+git commit -m "message"
+git push
+
+code .
+
+pwd
+ls -la
+</pre>
+
+</div>
+
+</div>
+
+<div class="footer">
+Claude Code Master Guide • Mobile Friendly Edition
+</div>
+
+</body>
+</html>
